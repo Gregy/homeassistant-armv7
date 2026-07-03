@@ -1,0 +1,16 @@
+homeassistant-armv7
+Copyright 2026 Petr Gregor
+
+This product includes patched derivative works of software from the
+Home Assistant project (https://www.home-assistant.io/), namely:
+
+  - home-assistant/docker-base  (Apache License 2.0)
+  - home-assistant/docker       (Apache License 2.0)
+  - home-assistant/core         (Apache License 2.0)
+
+The Dockerfiles under patches/ are modifications of files originally
+distributed by the Home Assistant Authors under the Apache License 2.0.
+
+This is an unofficial community build for 32-bit ARM (armv7) and is not
+affiliated with, endorsed by, or supported by the Home Assistant project.
+"Home Assistant" is a trademark of the Home Assistant project.

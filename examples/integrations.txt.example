@@ -1,0 +1,30 @@
+# integrations.txt — your Home Assistant integrations, one domain per line.
+# Used ONLY by the optional "focused" build (scripts/gen-requirements.py) to bake
+# in just the dependencies you actually use, producing a smaller image.
+# Comments (#) and blank lines are ignored.
+#
+# Collect your domains from a running instance:
+#   config-entry domains:
+#     docker exec HA python3 -c "import json;print('\n'.join(sorted({e['domain'] for e in json.load(open('/config/.storage/core.config_entries'))['data']['entries']})))"
+#   YAML-configured domains:
+#     docker exec HA python3 -c "import yaml;L=type('L',(yaml.SafeLoader,),{});L.add_multi_constructor('',lambda l,t,n:None);print('\n'.join(sorted((yaml.load(open('/config/configuration.yaml'),L) or {}).keys())))"
+
+# ── example: config-entry domains ─────────────────────────────────────────────
+backup
+esphome
+go2rtc
+mqtt
+shelly
+sun
+met
+mobile_app
+radio_browser
+
+# ── example: YAML-configured domains ──────────────────────────────────────────
+automation
+script
+scene
+sensor
+binary_sensor
+template
+logger

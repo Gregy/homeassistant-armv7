@@ -1,0 +1,25 @@
+# ── Secrets & credentials (NEVER commit) ──────────────────────────────────────
+keys/
+*.pem
+*.pem.pub
+registry_secrets
+config.env
+
+# ── Ephemeral AWS state ───────────────────────────────────────────────────────
+ec2-state.env
+ec2-fix-state.env
+*-state.env
+
+# ── Build artifacts / large clones ────────────────────────────────────────────
+repos/
+wheelhouse/
+logs/
+logs-final/
+
+# ── Private local config (your own home setup) ────────────────────────────────
+scripts/integrations.txt
+scripts/requirements_user.txt
+
+# ── OS / editor noise ─────────────────────────────────────────────────────────
+.DS_Store
+*.swp
